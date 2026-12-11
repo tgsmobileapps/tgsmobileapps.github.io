@@ -5,7 +5,10 @@
       "namespace": "android_app",
       "package_name": "com.tgsmobileapps.pockettape",
       "sha256_cert_fingerprints": [
-        "46:10:FD:0F:FA:78:8E:49:B3:7F:E4:59:6B:5B:7D:8F:C0:DE:30:A8:D8:21:97:08:ED:DD:E3:DB:FB:BC:8C:E0"
+        "46:10:FD:0F:FA:78:8E:49:B3:7F:E4:59:6B:5B:7D:8F:C0:DE:30:A8:D8:21:97:08:ED:DD:E3:DB:FB:BC:8C:E0",
+        "52:AF:B3:7F:A0:80:29:58:C1:5D:C0:95:97:A8:79:C8:BB:7B:A1:F9:49:0D:3A:5C:AA:B7:36:E2:04:27:25:24",
+        "5C:86:9E:14:7F:D9:D5:8A:F5:1F:3B:93:42:3E:21:9E:6A:5B:13:EE:3D:BF:4F:C1:06:8D:E0:B4:07:CF:82:B4",
+        "02:5E:83:19:C2:C1:CF:A8:7C:CC:FC:96:74:1F:76:F6:AF:26:33:1A:DE:A3:E1:F8:CD:93:FF:3A:F8:F8:32:50"
       ]
     }
   }
