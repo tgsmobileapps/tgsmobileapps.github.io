@@ -13,10 +13,10 @@
 <body>
 <p>Opening the store… <a href="/" id="yedek">Continue</a></p>
 <script>
-  // Mağaza bağlantıları: uygulama yayına girince burayı doldur. Boşken ana sayfaya gider.
+  // Mağaza bağlantıları (iOS + Play yayında). Masaüstünde ana sayfaya gider.
   const MAGAZA = {
-    ios: "",     // https://apps.apple.com/app/idXXXXXXXXXX
-    android: "", // https://play.google.com/store/apps/details?id=com.tgsmobileapps.pockettape
+    ios: "https://apps.apple.com/app/id6836932736",
+    android: "https://play.google.com/store/apps/details?id=com.tgsmobileapps.pockettape",
   };
   const istenen = location.hash.slice(1);
   const ua = navigator.userAgent;
